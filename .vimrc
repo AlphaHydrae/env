@@ -33,22 +33,13 @@ call vundle#begin()
 
 Plugin 'VundleVim/Vundle.vim'
 Plugin 'ctrlpvim/ctrlp.vim'
-Plugin 'digitaltoad/vim-jade'
 Plugin 'ervandew/supertab'
 Plugin 'flazz/vim-colorschemes'
 Plugin 'godlygeek/tabular'
-Plugin 'groenewege/vim-less'
-Plugin 'kchmck/vim-coffee-script'
 Plugin 'leafgarland/typescript-vim'
 Plugin 'majutsushi/tagbar'
-Plugin 'rodjek/vim-puppet'
 Plugin 'scrooloose/nerdtree'       " Tree explorer
-Plugin 'slim-template/vim-slim'
-Plugin 'tpope/vim-fugitive'        " Git wrapper
 Plugin 'tpope/vim-markdown'
-Plugin 'tpope/vim-rails'
-Plugin 'wavded/vim-stylus'
-Plugin 'wincent/Command-T'         " Fast file navigation
 Plugin 'Quramy/tsuquyomi'          " TypeScript plugin
 Plugin 'Shougo/vimproc.vim'        " Interactive command execution
 Plugin 'alvan/vim-closetag'        " Close XHTML tags
@@ -64,11 +55,8 @@ Plugin 'w0rp/ale'                  " Asynchronous Lint Engine
 Plugin 'vim-airline/vim-airline'   " Status line
 Plugin 'vim-airline/vim-airline-themes' " Airline themes
 Plugin 'cakebaker/scss-syntax.vim' " Sass/SCSS syntax
-Plugin 'posva/vim-vue'             " Vue syntax
-Plugin 'uarun/vim-protobuf'        " Protocol buffers syntax
 Plugin 'elixir-editors/vim-elixir' " Elixir syntax
 Plugin 'bkad/CamelCaseMotion'      " Camel-case motion
-Plugin 'neovimhaskell/haskell-vim' " Haskell syntax
 
 " Vundle Help
 " :PluginList       - lists configured plugins
