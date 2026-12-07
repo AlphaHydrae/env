@@ -100,6 +100,9 @@
 [delta]
   navigate = true  # use n and N to move between diff sections
   dark = true      # or light = true, or omit for auto-detection
+  # more prominent backgrounds for changed lines (defaults: #3f0001 and #002800)
+  minus-style = normal "#550002"
+  plus-style = syntax "#003a00"
 [include]
   path = .gitlocal
   path = .gitprivate
