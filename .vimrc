@@ -39,6 +39,7 @@ Plugin 'godlygeek/tabular'
 Plugin 'leafgarland/typescript-vim'
 Plugin 'majutsushi/tagbar'
 Plugin 'scrooloose/nerdtree'       " Tree explorer
+Plugin 'tpope/vim-fugitive'        " Git wrapper
 Plugin 'tpope/vim-markdown'
 Plugin 'Quramy/tsuquyomi'          " TypeScript plugin
 Plugin 'Shougo/vimproc.vim'        " Interactive command execution
