@@ -229,8 +229,9 @@ map <leader>p :call TogglePaste()<cr>
 autocmd VimEnter COMMIT_EDITMSG call OpenCommitMessageDiff()
 function OpenCommitMessageDiff()
   try
-    " Remove 'vert' if you want it horizontally split.
-    :vert Git diff --cached
+    " Use --paginate to always load the diff into a buffer: if pager.diff is set,
+    " fugitive runs the command in a terminal instead, which blocks :wqa (E948).
+    :vert Git --paginate diff --cached
 
     " Fix-up tmp buffer
     set filetype=diff noswapfile nomodified readonly
