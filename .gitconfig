@@ -96,7 +96,10 @@
 [core]
   excludesfile = ~/.gitignore
   editor = vim
-  pager = env LESS='' delta --paging=always
+  pager = env LESS='-M' delta --paging=always
+[pager]
+  diff = env LESS='-M +Gg' delta --paging=always
+  show = env LESS='-M +Gg' delta --paging=always
 [delta]
   navigate = true  # use n and N to move between diff sections
   dark = true      # or light = true, or omit for auto-detection
