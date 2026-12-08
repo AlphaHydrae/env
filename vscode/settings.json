@@ -230,6 +230,8 @@
     ".env.sample": "dotenv"
   },
   "git.openRepositoryInParentFolders": "never",
+  "git.terminalAuthentication": false,
+  "git.useIntegratedAskPass": false,
   "github.copilot.chat.codesearch.enabled": true,
   "github.copilot.enable": {
     "*": true,
@@ -238,6 +240,7 @@
     "scminput": false
   },
   "github.copilot.nextEditSuggestions.enabled": true,
+  "github.gitAuthentication": false,
   "gitlens.currentLine.enabled": false,
   "java.configuration.updateBuildConfiguration": "automatic",
   "java.completion.favoriteStaticMembers": [
@@ -287,7 +290,10 @@
   "makefile.configureOnOpen": false,
   "prettier.requireConfig": true,
   "redhat.telemetry.enabled": false,
+  "remote.autoForwardPorts": false,
   "remote.SSH.enableAgentForwarding": false,
+  "remote.SSH.path": "/usr/bin/ssh",
+  "security.workspace.trust.enabled": true,
   "sonarlint.rules": {
     "css:S4662": {
       "level": "off"
@@ -441,6 +447,7 @@
   "tailwindCSS.includeLanguages": {
     "phoenix-heex": "html"
   },
+  "task.allowAutomaticTasks": "off",
   "telemetry.telemetryLevel": "off",
   "terminal.integrated.commandsToSkipShell": [
     "workbench.view.explorer"
