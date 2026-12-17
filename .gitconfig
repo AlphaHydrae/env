@@ -103,9 +103,14 @@
   navigate = true  # use n and N to move between diff sections
   dark = true      # or light = true, or omit for auto-detection
   max-line-length = 0  # never cut long lines (default: 3000)
-  # more prominent backgrounds for changed lines (defaults: #3f0001 and #002800)
-  minus-style = normal "#550002"
-  plus-style = syntax "#003a00"
+
+  # Entirely new/removed lines: bright
+  plus-style = syntax "#006000"
+  minus-style = normal "#901011"
+
+  # Unchanged parts of edited lines: darker
+  plus-non-emph-style = syntax "#003a00"
+  minus-non-emph-style = normal "#550002"
 [include]
   path = .gitlocal
   path = .gitprivate
