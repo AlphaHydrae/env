@@ -140,11 +140,11 @@ endfunction
 " Toggle the paste mode with <Leader>p
 map <leader>p :call TogglePaste()<cr>
 
-" Show what is being committed in a vertical split, on the left, when writing a
+" Show what is being committed in a vertical split, on the right, when writing a
 " commit message.
 autocmd VimEnter COMMIT_EDITMSG call OpenCommitMessageDiff()
 function! OpenCommitMessageDiff()
-  leftabove vertical new
+  rightbelow vertical new
   silent 0read !git diff --cached --no-color --no-ext-diff
   setlocal buftype=nofile bufhidden=wipe noswapfile filetype=diff
   setlocal nomodifiable
