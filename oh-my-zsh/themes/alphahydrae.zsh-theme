@@ -46,8 +46,10 @@ function _background_jobs_async() {
   [[ $(jobs -l | wc -l) -gt 0 ]] && echo -n "black default %{%F{cyan}%}⚙"
 }
 
-# Machine backup age (delegates to shared script)
+# Machine backup age (delegates to shared script), which tmux shows in its own
+# status bar
 function _backup_status_async {
+  [[ -n "$TMUX" ]] && return
   backup_status
 }
 

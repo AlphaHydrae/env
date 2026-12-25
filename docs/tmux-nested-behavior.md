@@ -167,7 +167,8 @@ Mode marker branch order in `.tmux.conf`:
 
 ### Right status
 
-- Backup freshness indicator (cached)
+- Backup freshness indicator (cached), unless `PROMPT_BACKUP_AGE` is `off` in the
+  environment that the tmux server was started from
 - CPU and memory metrics
 - Clock only when role is not `inner`
 

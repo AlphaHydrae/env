@@ -3,7 +3,7 @@
 # Right status renderer for tmux.
 #
 # Displayed features (left-to-right):
-# - Backup freshness indicator (when configured).
+# - Backup freshness indicator (unless PROMPT_BACKUP_AGE is off).
 # - CPU usage.
 # - Memory usage.
 # - Clock (hidden for inner nested sessions to reduce duplication).
@@ -65,7 +65,6 @@ backup_label_and_color() {
     fi
   fi
 
-  unset PROMPT_BACKUP_AGE
   backup_age="$(backup_status)"
 
   case "$backup_age" in
