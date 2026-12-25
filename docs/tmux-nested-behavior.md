@@ -152,7 +152,8 @@ Each invocation can re-evaluate nested context and re-apply expected mode.
 - `user@host` context, with root marker when needed.
 - Optional environment badge from host-environment helper.
 - In a virtual machine (environment file containing `vm-<name>`), a
-  `⬢ user@name` badge instead of all of the above.
+  `⬢ user@name` badge instead of all of the above, or `⬢ name` for the main user
+  (named on the second line of the file).
 
 ### Mode marker segment
 

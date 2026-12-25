@@ -3,7 +3,8 @@
 # Left status renderer for tmux.
 #
 # Displayed features (left-to-right):
-# - user@vm badge in a virtual machine, instead of the SSH badge and context.
+# - virtual machine badge (with the user unless it is the main one), instead of
+#   the SSH badge and context.
 # - SSH badge when inside an SSH context.
 # - user@host context (with root marker when relevant).
 # - host environment badge (for production/staging/etc when configured).
@@ -35,12 +36,12 @@ append_segment() {
   prev_bg="$bg"
 }
 
-vm_name="$(host_environment_vm_name)"
+vm_context="$(host_environment_vm_context)"
 user=''
 
-if [[ -n "$vm_name" ]]; then
+if [[ -n "$vm_context" ]]; then
   # Always shown, however the user logged in.
-  append_segment "black" "colour${HOST_ENVIRONMENT_VM_COLOR}" "⬢ $(id -un)@${vm_name}"
+  append_segment "black" "colour${HOST_ENVIRONMENT_VM_COLOR}" "⬢ ${vm_context}"
 else
   IFS='|' read -r ssh_flag user host is_root <<EOF
 $(prompt_context_info)
