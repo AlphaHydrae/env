@@ -151,6 +151,8 @@ Each invocation can re-evaluate nested context and re-apply expected mode.
 - SSH badge when on SSH context.
 - `user@host` context, with root marker when needed.
 - Optional environment badge from host-environment helper.
+- In a virtual machine (environment file containing `vm-<name>`), a
+  `⬢ user@name` badge instead of all of the above.
 
 ### Mode marker segment
 

@@ -16,6 +16,9 @@ source "$THEME_DIR/../../bin/backup-status.sh"
 source "$THEME_DIR/../../bin/host-environment.sh"
 source "$THEME_DIR/../../bin/prompt-context.sh"
 
+# The virtual machine this runs in, if any. Read once: it does not change.
+PROMPT_VM_NAME="$(host_environment_vm_name)"
+
 # Hooks
 # =====
 
@@ -265,6 +268,12 @@ prompt_backup() {
 # Context: [ssh] user@hostname (who am I and where am I)
 prompt_context() {
   [[ -n "$TMUX" ]] && return
+
+  # Always shown in a virtual machine, however the user logged in.
+  if [[ -n "$PROMPT_VM_NAME" ]]; then
+    prompt_segment $HOST_ENVIRONMENT_VM_COLOR black "⬢ %n@${PROMPT_VM_NAME}"
+    return
+  fi
 
   # Hide if the current user matches the configured default user.
   if [[ "$USERNAME" != "$DEFAULT_USER" || -n "$SSH_CLIENT" ]]; then
